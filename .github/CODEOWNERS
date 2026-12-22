@@ -1,0 +1,8 @@
+# ---- HybridSource protection (keep last) ----
+# Kept by HybridSource for contributor safety: the licence, and this file, change only with a
+# HybridSource review. Add your own owners ABOVE this block; it must stay last.
+/LICENSE* @HybridSource-Protected/licence-review
+/LICENCE* @HybridSource-Protected/licence-review
+/LICENSES/ @HybridSource-Protected/licence-review
+/COPYING* @HybridSource-Protected/licence-review
+/.github/CODEOWNERS @HybridSource-Protected/licence-review
